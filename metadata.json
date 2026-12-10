@@ -1,0 +1,6 @@
+{
+  "name": "JurisActe — Rédaction d'actes juridiques",
+  "description": "Espace de rédaction d'actes de procédure et contrats en droit camerounais et OHADA avec modèles personnalisables, guides méthodologiques, délais et export A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
